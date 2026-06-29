@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Human to Human — Docs</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <div class="layout">
+    <header class="topbar">
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="sidebar" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="brand">
+        <strong>Human to Human</strong>
+        <span class="brand-sub">Documentation</span>
+      </div>
+    </header>
+
+    <div class="shell">
+      <aside id="sidebar" class="sidebar" aria-label="Documentation navigation">
+        <nav id="nav" class="nav"></nav>
+      </aside>
+
+      <div class="backdrop" hidden></div>
+
+      <main id="content" class="content" tabindex="-1">
+        <article id="article" class="article prose"></article>
+      </main>
+    </div>
+  </div>
+
+  <script id="docs-data" type="application/json">__DOCS_DATA__</script>
+  <script src="app.js"></script>
+</body>
+</html>

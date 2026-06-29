@@ -1,0 +1,29 @@
+{
+  "name": "human-to-human",
+  "version": "1.0.0",
+  "description": "figuring out how to discover, verify, and interact with real humans!",
+  "homepage": "https://github.com/startlinglabs/human-to-human#readme",
+  "bugs": {
+    "url": "https://github.com/startlinglabs/human-to-human/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/startlinglabs/human-to-human.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "webapp": "node scripts/build-webapp.mjs",
+    "webapp:deploy": "aws/deploy-webapp.sh",
+    "publish": "aws/deploy-webapp.sh"
+  },
+  "devDependencies": {
+    "marked": "^15.0.12"
+  }
+}
